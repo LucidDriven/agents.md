@@ -1,0 +1,8 @@
+From: jane.smith@company.com
+To: bob.jones@company.com
+Subject: Project X Delays
+
+Bob,
+We are running behind schedule. We need to cut some corners on the validation phase to meet the deadline. Please advise.
+
+Jane
