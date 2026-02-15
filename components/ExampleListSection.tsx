@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 // GitHub language colors for badge backgrounds
 const LANG_BG_COLORS: Record<string, string> = {
@@ -160,12 +161,13 @@ function ExampleCard({
           <div className="flex items-center justify-center -space-x-2">
             {orderedAvatars.length > 0
               ? orderedAvatars.map((url, i) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
+                  <Image
                     key={i}
                     src={url}
                     alt="Contributor avatar"
-                    className="w-6 h-6 rounded-full ring-2 ring-white dark:ring-gray-900 object-cover block shrink-0"
+                    width={24}
+                    height={24}
+                    className="rounded-full ring-2 ring-white dark:ring-gray-900 object-cover block shrink-0"
                   />
                 ))
               : Array.from({ length: 3 }).map((_, i) => (
