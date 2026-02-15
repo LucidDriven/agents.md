@@ -1,0 +1,4 @@
+CONTRACT AGREEMENT
+
+Section 4.2: Liability
+The Service Provider shall not be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses.

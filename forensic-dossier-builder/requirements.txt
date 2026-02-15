@@ -1,0 +1,7 @@
+PyMuPDF
+OCRmyPDF
+pytesseract
+pandas
+networkx
+spacy
+requests

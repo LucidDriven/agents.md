@@ -1,0 +1,32 @@
+[
+    {
+        "source_id": "d9f0af8c1c7a205531498e8f5d50f9a5c7966ee7a44663e2782444fa982d196b",
+        "original_filename": "doc1.txt",
+        "file_path": "forensic-dossier-builder/data/raw/doc1.txt",
+        "file_size": 181,
+        "ingest_timestamp": "2026-02-15T08:50:57.856549",
+        "content_hash": "d9f0af8c1c7a205531498e8f5d50f9a5c7966ee7a44663e2782444fa982d196b",
+        "extracted_text_snippet": "DEPOSITION OF JOHN DOE\nDATE: 2023-10-15\n\nQ: Were you aware of the safety report dated July 12th?\nA: I do not recall seeing that specific report, but I was aware of general concerns.",
+        "full_text_path": "forensic-dossier-builder/data/processed/d9f0af8c1c7a205531498e8f5d50f9a5c7966ee7a44663e2782444fa982d196b.txt"
+    },
+    {
+        "source_id": "e833a74e1e2f82bfb1b540a790a7de3996df04a9c0f89a839132a6416c2985d2",
+        "original_filename": "doc2.txt",
+        "file_path": "forensic-dossier-builder/data/raw/doc2.txt",
+        "file_size": 213,
+        "ingest_timestamp": "2026-02-15T08:50:57.857632",
+        "content_hash": "e833a74e1e2f82bfb1b540a790a7de3996df04a9c0f89a839132a6416c2985d2",
+        "extracted_text_snippet": "From: jane.smith@company.com\nTo: bob.jones@company.com\nSubject: Project X Delays\n\nBob,\nWe are running behind schedule. We need to cut some corners on the validation phase to meet the deadline. Please ",
+        "full_text_path": "forensic-dossier-builder/data/processed/e833a74e1e2f82bfb1b540a790a7de3996df04a9c0f89a839132a6416c2985d2.txt"
+    },
+    {
+        "source_id": "49939c55698ac17badcdef013c16c6a9941a5dd60551eb6533d48ef2199c3f97",
+        "original_filename": "doc3.txt",
+        "file_path": "forensic-dossier-builder/data/raw/doc3.txt",
+        "file_size": 253,
+        "ingest_timestamp": "2026-02-15T08:50:57.858383",
+        "content_hash": "49939c55698ac17badcdef013c16c6a9941a5dd60551eb6533d48ef2199c3f97",
+        "extracted_text_snippet": "CONTRACT AGREEMENT\n\nSection 4.2: Liability\nThe Service Provider shall not be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of prof",
+        "full_text_path": "forensic-dossier-builder/data/processed/49939c55698ac17badcdef013c16c6a9941a5dd60551eb6533d48ef2199c3f97.txt"
+    }
+]
