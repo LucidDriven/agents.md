@@ -1,0 +1,6 @@
+pymupdf
+ocrmypdf
+pytesseract
+pandas
+networkx
+spacy
